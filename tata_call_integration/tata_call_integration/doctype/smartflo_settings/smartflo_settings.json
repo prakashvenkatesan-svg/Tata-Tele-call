@@ -1,0 +1,75 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-13 10:57:01.959593",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "api_token",
+  "did_number",
+  "base_url",
+  "webhook_secret",
+  "allowed_roles_section",
+  "allowed_roles"
+ ],
+ "fields": [
+  {
+   "description": "Bearer token from Tata Smartflo portal \u2192 API Credentials",
+   "fieldname": "api_token",
+   "fieldtype": "Password",
+   "in_list_view": 1,
+   "label": "Smartflo API Token",
+   "reqd": 1
+  },
+  {
+   "default": "919240249800",
+   "description": "Your Tata DID e.g. 919240249800",
+   "fieldname": "did_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "DID Number (Caller ID)",
+   "reqd": 1
+  },
+  {
+   "default": "https://api-smartflo.tatatelebusiness.com",
+   "description": "Leave default unless Tata support specifies otherwise",
+   "fieldname": "base_url",
+   "fieldtype": "Data",
+   "label": "Smartflo API Base URL"
+  },
+  {
+   "description": "Used to verify inbound webhook signatures from Smartflo",
+   "fieldname": "webhook_secret",
+   "fieldtype": "Password",
+   "label": "Webhook Secret (optional)"
+  },
+  {
+   "fieldname": "allowed_roles_section",
+   "fieldtype": "Section Break",
+   "label": "Access Control"
+  },
+  {
+   "description": "Only users with these roles see the Call button",
+   "fieldname": "allowed_roles",
+   "fieldtype": "Table MultiSelect",
+   "label": "Roles Allowed to Make Calls",
+   "options": "Has Role"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-05-13 10:57:01.959593",
+ "modified_by": "Administrator",
+ "module": "Tata Call Integration",
+ "name": "Smartflo Settings",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
